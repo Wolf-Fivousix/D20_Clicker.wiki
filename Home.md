@@ -17,7 +17,7 @@ In addition the project also allows you to:
 * Reset your progress to get boosters for increased points.
 * Export/Import your progress between computers.
 ### Wireframe
-
+![Project Wireframes](https://github.com/Wolf-Fivousix/D20_Clicker/blob/master/D20_Clicker_Wireframe.png?raw=true)
 ### Architecture and Technologies:
 D20 Clicker is fully implemented in JavaScript for the game logic.
 CSS for effect rendering.
